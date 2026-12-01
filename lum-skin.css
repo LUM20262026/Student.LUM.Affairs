@@ -190,3 +190,12 @@ html[data-theme=light] .lum-foot svg{color:rgba(40,52,84,.35)}html[data-theme=li
 #lumix .lix-man img{width:100%;height:100%;display:block;filter:brightness(1.12) contrast(1.06)}
 #lumix .lix-man+.lix-man{display:none}
 #lumix .ix-nm{z-index:4}
+
+/* v9 mini scene owner photo */
+.lum-scene.mini{--w:190px}
+.lum-scene.mini .mm{position:absolute;left:50%;bottom:2%;height:60%;aspect-ratio:768/1344;transform:translateX(-50%);z-index:2;-webkit-mask-image:radial-gradient(ellipse 50% 52% at 50% 50%,#000 58%,transparent 100%);mask-image:radial-gradient(ellipse 50% 52% at 50% 50%,#000 58%,transparent 100%);animation:lsfl 6s ease-in-out infinite}
+.lum-scene.mini .mm img{width:100%;height:100%;display:block;filter:brightness(1.12) contrast(1.06)}
+.lum-scene.mini{z-index:3!important;opacity:1}
+/* v10 centering */
+.lum-scene.mini .mm{left:0;right:0;margin:0 auto;transform:none;width:calc(var(--w)*.671);height:auto;aspect-ratio:768/1344}
+.lum-hero .hv .hg{left:calc(7% - 40px)!important}

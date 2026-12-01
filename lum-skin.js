@@ -1,7 +1,7 @@
 /* LUM skin: scene (lamp + light + animated man), intro, portal hero, theme toggle. Visual layer only. */
 (function(){
 'use strict';
-var d=document,h=d.documentElement;
+var d=document,h=d.documentElement;var BASE=(function(){var c=d.currentScript;if(c&&c.src)return c.src.replace(/[^\/]*(\?.*)?$/,'');var a=d.getElementsByTagName('script');for(var i=a.length-1;i>=0;i--){if(/lum-skin\.js/.test(a[i].src))return a[i].src.replace(/[^\/]*(\?.*)?$/,'')}return ''})();
 function man(){var sk='#a86a40',sd='#8a5330',bk='#121212',or='#e08a1e';
 var hair='';[[88,40,14],[100,34,15],[112,32,15],[124,36,15],[134,46,13],[84,54,12],[138,60,11],[96,44,13],[122,44,13],[110,42,14]].forEach(function(c){hair+='<circle cx="'+c[0]+'" cy="'+c[1]+'" r="'+c[2]+'" fill="#1a1410"/>'});
 var lap='<g transform="rotate(-8 80 200)"><path d="M34 176L104 168L110 214L40 224Z" fill="#8d9097" stroke="#5d6066" stroke-width="2"/><path d="M40 224L110 214L112 220L42 230Z" fill="#6c7077"/><g class="scr"><path d="M40 182L99 175L103 205L45 213Z" fill="#c9cdd4" opacity=".55"/></g></g>';
@@ -30,7 +30,7 @@ var b=d.body,portal=b.classList.contains('lum-portal');
 try{var t=localStorage.getItem('lum_theme');if(portal&&t)h.setAttribute('data-theme',t)}catch(e){}
 /* portal hero */
 var hv=d.getElementById('lum-hero-scene');if(hv)hv.innerHTML='<div class="ph"></div><div class="ov"></div><div class="cone"></div><div class="hg"></div><div class="hm"><img src="lum-owner.jpg" alt=""></div><div class="shade"></div><div class="gl"></div><div class="sw"></div>'+scene('lump').replace('lum-scene lump','lum-scene lump')+(function(){var m='';for(var i=0;i<16;i++)m+='<span class="mote" style="left:'+(Math.random()*100)+'%;animation-delay:'+(-Math.random()*7).toFixed(2)+'s"></span>';return m})();
-else if(!portal){b.insertAdjacentHTML('beforeend',scene('mini'))}
+else if(!portal){b.insertAdjacentHTML('beforeend',scene('mini'));var ms=b.querySelector('.lum-scene.mini');if(ms){var mm=d.createElement('div');mm.className='mm';mm.innerHTML='<img src="'+BASE+'lum-owner.jpg" alt="">';ms.appendChild(mm)}}
 if(portal){var bl='',x=0,hs=[30,58,40,76,48,34,66,44,84,52,38,70,46,60,36,80,50,42,64];for(var k=0;k<80;k++){var w=22+(k*7)%18,hh=hs[k%hs.length]*.6+8;bl+='<rect x="'+x+'" y="'+(60-hh)+'" width="'+w+'" height="'+hh+'"/>';if(k%2==0)bl+='<rect class="w" style="animation-delay:'+(-(k%7)*.6)+'s" x="'+(x+6)+'" y="'+(60-hh+7)+'" width="3" height="3"/>';x+=w+4}
 var f=d.createElement('div');f.className='lum-foot';f.innerHTML='<span>جامعة اللوتس · شئون الطلاب</span><svg viewBox="0 0 1600 60" preserveAspectRatio="xMidYMax slice" fill="none" stroke="currentColor" stroke-width="1.2">'+bl+'</svg>';var mn=d.querySelector('main');if(mn)mn.appendChild(f)}
 /* theme toggle (portal only, subpages keep their own) */
