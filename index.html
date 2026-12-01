@@ -532,8 +532,9 @@ html{background:#0a1029}body{min-height:100vh}
   .uni-name{font-size:1.6rem}
 }
 </style>
+<link rel="stylesheet" href="lum-skin.css">
 </head>
-<body>
+<body class="lum-portal">
 
 <canvas id="bg"></canvas>
 <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
@@ -547,24 +548,18 @@ html{background:#0a1029}body{min-height:100vh}
 </div>
 
 <!-- ========== HEADER ========== -->
-<header class="hero">
-  <div class="logo-wrap">
-    <div class="logo-core">
-      <img src="logo.png" alt="شعار جامعة اللوتس" id="logoImg">
-    </div>
+<header class="lum-hero" id="lum-hero">
+  <div class="hv" id="lum-hero-scene"></div>
+  <div class="hc">
+    <div class="logo-wrap"><div class="logo-core"><img src="logo.png" alt="شعار جامعة اللوتس" id="logoImg"></div></div>
+    <p class="hk"><span dir="ltr">01 / 02</span></p>
+    <h1 class="uni-name"><span class="hl l1"><i>جامعة</i></span><span class="hl l2"><i>اللوتس</i></span></h1>
+    <p class="subtitle">بوابة أنظمة شئون الطلاب</p>
+    <div class="designer"><i class="bi bi-stars"></i><span>تصميم <b>م. بولس سمير</b> &nbsp;|&nbsp; مدير شئون الطلاب</span></div><br>
+    <a class="cta" href="#grid"><b>&lsaquo;</b><span>اختر النظام</span></a>
   </div>
-
-  <h1 class="uni-name">جامعة اللوتس</h1>
-  <p class="subtitle">بوابة أنظمة شئون الطلاب</p>
-
-  <div class="designer">
-    <i class="bi bi-stars"></i>
-    <span>تصميم <b>م. بولس سمير</b> &nbsp;|&nbsp; مدير شئون الطلاب</span>
-  </div>
-
-  <svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M0,30 C240,70 480,0 720,30 C960,60 1200,10 1440,35 L1440,60 L0,60 Z"/>
-  </svg>
+  <svg class="skyline" viewBox="0 0 620 210" aria-hidden="true" preserveAspectRatio="xMaxYMax meet"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M0 204H620"/><path d="M14 204v-30h30v30"/><path d="M52 204v-58h44v58"/><path d="M60 146h28"/><path d="M104 204v-22h26v22"/><path d="M138 204v-92h20v92"/><path d="M148 112v-14"/><path d="M166 204v-44h40v44"/><path d="M214 204v-66h34v66"/><path d="M256 204v-36h26v36"/><path d="M290 204v-108h22v108"/><path d="M301 96v-12"/><path d="M320 204v-52h48v52"/><path d="M376 204v-70h30v70"/><path d="M414 204v-28h22v28"/><path d="M444 204v-88h26v88"/><path d="M478 204v-48h40v48"/><path d="M526 204v-76h22v76"/><path d="M556 204v-38h34v38"/><path d="M598 204v-62h22v62"/></g></svg>
+  <span class="cue" aria-hidden="true"></span>
 </header>
 
 <!-- ========== SYSTEMS ========== -->
@@ -1164,5 +1159,6 @@ window.addEventListener('beforeunload', function(e) {
     }
 });
 </script>
+<script src="lum-skin.js"></script>
 </body>
 </html>
